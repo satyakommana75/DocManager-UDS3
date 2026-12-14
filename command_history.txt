@@ -1,0 +1,5 @@
+cd /d D:\Datascience3.0\Projects_All
+git clone https://github.com/Monalsingh/DocManager-UDS3.git
+cd DocManager-UDS3
+code .
+doskey /history > command_history.txt
