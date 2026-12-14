@@ -49,3 +49,4 @@ class DocumentService:
 
     def search_document(self, tag=None, date=None):
         return self.repo.search_documents(tag, date)
+        #return self.repo.search_documents(tag, date)

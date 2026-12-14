@@ -52,8 +52,11 @@ class DocumentRepository:
             # WHERE, OR
 
             if tag:
-                 conditions.append("tags LIKE ?")
-                 params.append(f"%{tag}%")
+                for t in tag.split(","):
+                    t = t.strip()
+                    if t:
+                        conditions.append("LOWER(tags) LIKE LOWER(?)")
+                        params.append(f"%{t}%")
 
             if date:
                 conditions.append("lecture_date = ?")
